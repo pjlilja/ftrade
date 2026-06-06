@@ -1,0 +1,30 @@
+{
+  "strategy_name": "SuperTMFIRegime",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "ema_mfi_fast": 9,
+      "atr_length": 12,
+      "mfi_len": 11
+    },
+    "sell": {
+      "ema_mfi_long": 16
+    },
+    "stoploss": {
+      "stoploss": -0.078
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.102,
+      "trailing_stop_positive_offset": 0.168,
+      "trailing_only_offset_is_reached": false
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-06-06 14:18:10.440676+00:00"
+}

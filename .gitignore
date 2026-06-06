@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Downloaded market data (re-downloadable)
+user_data/data/
+
+# Live trade database — never commit this
+user_data/tradesv3.sqlite
+user_data/tradesv3.sqlite-journal
+
+# Backtest / hyperopt output
+user_data/backtest_results/
+user_data/hyperopt_results/
+user_data/logs/
+
+# FreqTrade plot output
+user_data/plot/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

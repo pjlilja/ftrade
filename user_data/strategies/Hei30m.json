@@ -1,0 +1,25 @@
+{
+  "strategy_name": "Hei30m",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "max_open_trades": {
+      "max_open_trades": 1
+    },
+    "buy": {
+      "len": 58
+    },
+    "stoploss": {
+      "stoploss": -0.254
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.244,
+      "trailing_stop_positive_offset": 0.247,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-06-06 15:19:09.940627+00:00"
+}

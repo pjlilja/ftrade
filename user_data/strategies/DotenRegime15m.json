@@ -1,0 +1,26 @@
+{
+  "strategy_name": "DotenRegime15m",
+  "params": {
+    "roi": {
+      "0": 100
+    },
+    "max_open_trades": {
+      "max_open_trades": 11
+    },
+    "buy": {
+      "adx_threshold": 26,
+      "length": 27
+    },
+    "stoploss": {
+      "stoploss": -0.244
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.272,
+      "trailing_stop_positive_offset": 0.363,
+      "trailing_only_offset_is_reached": false
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-06-06 16:12:48.486804+00:00"
+}
